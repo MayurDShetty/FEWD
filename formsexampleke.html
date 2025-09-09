@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Example 1</title>
+  </head>
+  <body>
+    <form>
+      First Name:<input
+        type="text"
+        name="FirstName"
+        value="FirstName"
+        size="20"
+      /><br /><br />
+      Last Name:<input
+        type="text"
+        name="LastName"
+        value="LastName"
+        size="20"
+      /><br /><br />
+      USN:<input type="text" name="USN" value="USN" size="20" /><br /><br />
+      <b>Semester</b>
+      <select>
+        <option value="3">Third</option>
+        <option value="4">Fourth</option>
+        <option value="5">Fifth</option>
+        <option value="6">Sixth</option>
+        <option value="7">Seventh</option>
+        <option value="8">Eighth</option>
+      </select>
+
+      <b>Gender:</b>
+      <input type="radio" name="Gender" value="Male" />MALE
+      <input type="radio" name="Gender" value="Female" />FEMALE
+      <input type="radio" name="Gender" value="OTHERS" />OTHERS
+      <b><br />Clubs:</b><br />
+      <input type="checkbox" name="clubs" value="Aeroclub" />Aero Club
+      <input type="checkbox" name="clubs" value="Kalanjali" />Kalanjali
+      <input type="checkbox" name="clubs" value="Stereoclub" />Stereo Club
+      <br />COMMENTS:<br /><textarea
+        name="Comments"
+        rows="10"
+        cols="50"
+        wrap
+      ></textarea
+      ><br /><br />
+      <input type="Submit" value="Submit" />
+      <input type="Reset" value="Reset" />
+    </form>
+  </body>
+</html>
